@@ -1,0 +1,95 @@
+.tournament-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 20px;
+    padding-bottom: 300px; /* Ruang agar tidak terhalang tombol */
+}
+
+.bracket-row {
+    display: flex;
+    gap: 50px;
+    min-height: 500px; /* Tinggi minimum agar perataan tengah berfungsi */
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around; /* Ini yang membuat Match 5 di tengah Match 1&2 */
+    width: 280px;
+}
+
+.column-header {
+    font-size: 11px;
+    color: #64748b;
+    text-align: center;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Match Card */
+.match-card {
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.match-title {
+    font-size: 9px;
+    padding: 5px 10px;
+    background: #1f2937;
+    color: #94a3b8;
+}
+
+.team-row {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #1f2937;
+}
+
+.team-row:last-child { border: none; }
+
+.team-name {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 14px;
+}
+
+.team-score {
+    width: 40px;
+    background: #030712 !important;
+    border: 1px solid #3b82f6;
+    color: white !important;
+    text-align: center;
+    border-radius: 4px;
+}
+
+/* Warna Pemenang */
+.winner-bg { background: rgba(34, 197, 94, 0.2) !important; border-left: 4px solid #22c55e !important; }
+.loser-bg { background: rgba(239, 68, 68, 0.1) !important; border-left: 4px solid #ef4444 !important; }
+
+/* Grand Final Area */
+.grand-final-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px dashed #f59e0b;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.bracket-label.gold { color: #f59e0b; font-size: 22px; margin-bottom: 20px; }
+
+/* Admin Panel */
+.fixed-admin-panel {
+    position: fixed; bottom: 0; left: 0; width: 100%;
+    background: rgba(15, 23, 42, 0.98); padding: 15px 0;
+    display: none; justify-content: center; z-index: 1000;
+    border-top: 2px solid #3b82f6;
+}

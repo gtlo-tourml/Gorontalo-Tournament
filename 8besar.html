@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M7 - Grand Final Bracket</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/bracket-8.css">
+</head>
+<body>
+    <a href="index.html" class="btn-back">← MENU UTAMA</a>
+
+    <div class="main-scroll-container">
+        <header class="section-header">
+            <h1 class="glitch-text">KNOCK OUT STAGE</h1>
+            <p>Double Elimination</p>
+        </header>
+
+        <div class="tournament-wrapper">
+            <div class="bracket-area">
+                <h3 class="bracket-label upper"></h3>
+                <div class="bracket-row">
+                    <div class="column" id="upper-quarter"></div>
+                    <div class="column" id="upper-semi"></div>
+                    <div class="column" id="upper-final"></div>
+                </div>
+            </div>
+
+            <div class="grand-final-area">
+                <h3 class="bracket-label gold">GRAND FINAL</h3>
+                <div id="grand-final-slot"></div>
+            </div>
+
+            <div class="bracket-area">
+                <h3 class="bracket-label lower">LOWER BRACKET</h3>
+                <div class="bracket-row">
+                    <div class="column" id="lower-round1"></div>
+                    <div class="column" id="lower-round2"></div>
+                    <div class="column" id="lower-round3"></div>
+                    <div class="column" id="lower-final"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="fixed-admin-panel" id="admin-only">
+        <button class="btn-custom" onclick="simpan8()">💾 SIMPAN DATA M7</button>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.17.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.17.1/firebase-database-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/render8.js"></script>
+</body>
+</html>

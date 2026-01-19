@@ -1,0 +1,105 @@
+/* Container Match */
+#bracket16-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 20px;
+    margin-bottom: 150px; /* Ruang agar tidak tertutup tombol */
+}
+
+/* Kotak Pertandingan */
+.match-box.knockout {
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #334155;
+}
+
+.team-slot {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    transition: background 0.3s;
+}
+
+.team-slot input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    outline: none;
+}
+
+/* Warna Skor Putih */
+.score-input {
+    width: 45px;
+    height: 35px;
+    background: #0f172a !important;
+    color: white !important;
+    text-align: center;
+    border-radius: 5px;
+    border: 1px solid #334155;
+    font-weight: bold;
+}
+
+/* Indikator Menang & Kalah */
+.winner-bg { background-color: rgba(34, 197, 94, 0.4) !important; border-left: 5px solid #22c55e; }
+.loser-bg { background-color: rgba(239, 68, 68, 0.3) !important; border-left: 5px solid #ef4444; }
+
+/* FIX POSISI TOMBOL DI BAWAH */
+/* Container Tombol di Bawah */
+.save-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(15, 23, 26, 0.98);
+    padding: 15px 0;
+    display: none; /* Akan diubah jadi flex oleh JS */
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Jarak antar tombol */
+    z-index: 999999;
+    border-top: 2px solid #3b82f6;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.5);
+}
+
+/* Styling Tombol agar Proporsional Berdampingan */
+.save-container button {
+    /* Ini kuncinya: Membagi ruang secara adil */
+    flex: 0 1 300px; 
+    padding: 12px 15px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    font-weight: 800;
+    font-size: 13px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap; /* Teks tidak boleh turun ke bawah */
+    transition: 0.3s;
+}
+
+.btn-pull { background: #3b82f6; }
+.btn-save-fixed { background: #22c55e; }
+
+.save-container button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.2);
+}
+
+/* CSS Responsif untuk HP agar tombol bertumpuk ke atas (tidak hilang ke samping) */
+@media (max-width: 650px) {
+    .save-container {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+    .save-container button {
+        width: 90%;
+        flex: none;
+    }
+}
